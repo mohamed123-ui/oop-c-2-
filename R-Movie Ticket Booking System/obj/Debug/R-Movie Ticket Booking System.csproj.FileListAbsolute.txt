@@ -1,0 +1,7 @@
+C:\Users\HP\source\repos\R-Movie Ticket Booking System\R-Movie Ticket Booking System\bin\Debug\R-Movie Ticket Booking System.exe.config
+C:\Users\HP\source\repos\R-Movie Ticket Booking System\R-Movie Ticket Booking System\bin\Debug\R-Movie Ticket Booking System.exe
+C:\Users\HP\source\repos\R-Movie Ticket Booking System\R-Movie Ticket Booking System\bin\Debug\R-Movie Ticket Booking System.pdb
+C:\Users\HP\source\repos\R-Movie Ticket Booking System\R-Movie Ticket Booking System\obj\Debug\R-Movie Ticket Booking System.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\R-Movie Ticket Booking System\R-Movie Ticket Booking System\obj\Debug\R-Movie Ticket Booking System.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\R-Movie Ticket Booking System\R-Movie Ticket Booking System\obj\Debug\R-Movie Ticket Booking System.exe
+C:\Users\HP\source\repos\R-Movie Ticket Booking System\R-Movie Ticket Booking System\obj\Debug\R-Movie Ticket Booking System.pdb
